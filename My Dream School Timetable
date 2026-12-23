@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title> My Dream School Timetable </title>
+</head> <body>
+    <h1> My Dream School Timetable</h1>
+    <P>
+    This webpageshows my dream school timetable, favourite subjects, school activities, and useful learning links </P>
+    <h2> Useful learning </h2>
+    <p> Explore fun science topics here:
+        <a href="https://www.nasa.gov/"
+        target="_blank">NASA Webisite</a>
+    </p>
+    <P> Learn more about codinh here:
+        <a href="https://code.org/"
+        target="_blank"> Code.org</a>
+    </P>
+    <h2> My Morning School Routine </h2>
+    <<ol>
+        <li> Wake up early nad get ready.</li>
+        <li> Pcak my school bag.</li>
+        <li> Eat a healthy breakfast.</li>
+        <li> Reach school on time</li>
+        <Li> Attend the morning assembly.</Li>
+    </ol>
+    <h2> Things I Want in my Dream School</h2>
+    <ul>
+        <li> Smart classrooms</ii>
+            <li> Fun coding labs</li>
+            <li> Sports ground</li>
+            <li> Library with storybooks</li>
+            <li> Creative art room </li>
+        </ul>
+        <h2> School Subject Descriptions</h2>
+        <dl> 
+            <dt> Mathematics</dt>
+            <dd> A subject where we learn numbers, patterns, shapes, and problem-solving</dd>
+            <dt> Science </dt>
+            <dd> A subject where we can learn nature, experiments, space, animals, and inventions. </dd>
+            <dt> Coding </dt>
+            <dd>A subject where we can learn how to create games, apps, websites, and animations.
+            <dt> Art </dt>
+            <dd> A subjevt where we express our ideas through  drawing, colouring, and design.</dd>
+            <h2> My Dream Timetable</h2>
+            <table border="3">
+                <tr>
+                    <th>Day</th>
+                    <th> Period1</th
+                        <th>Period2</th>
+                        <th>Period3</th>
+                        <th>Period4</th>
+                </tr>
+                <tr>
+                    <td> Monday</td>
+                    <td>Mathematics</td>
+                    <td> Science</td>
+                    <td>Coding</td>
+
+                    <td> Sports</td>
+                </tr>
+                <tr>
+                    <td> Tuesday</td>
+                    <td>English</td>
+                    <td> Mathematics</td>
+                    <td>Coding</td>
+                    <td> Art</td>
+                    <td> Music</td>
+                </tr>
+                <tr>
+                    <td> Wednesday</td>
+                    <td>Science</td>
+                    <td> Coding</td>
+                    <td>Library</td>
+                    
+                    <td> Sports</td>
+                </tr>
+                <tr>
+                    <td> Thursday</td>
+                    <td>Social Studies</td>
+                    <td> English</td>
+                    <td>Mathematics</td>
+                    
+                    <td>Art</td>
+                </tr>
+                <tr>
+                    <td> Friday</td>
+                    <td>Coding</td>
+                    <td> Science</td>
+                    <td>Music
+                    
+                    <td> Games </td>
+                </tr>
+</table>
+<h2> My Favourite School Activities</h2>
+<table border="2">
+    <tr>
+        <th>Activity</th>
+        <th> Where It Happens</th>
+        <th> Why I Like It</th>
+    
+    </tr>
+    <tr>
+        <td> Coding Club</td>
+        <td>Computer Lab</td>
+        <td> I can create games and websites</td>
+    </tr>
+    <tr>
+        <td> Football</td>
+        <td>Sports Ground</td>
+        <td> It keeps me active and happy.</td>
+        <tr>
+            <td> Art Class</td>
+            <td>Art Room</td>
+            <td> I can draw and show my creativity</td>
+    </tr>
+    <tr>
+        <td> Reading Time</td>
+        <td>Library</td>
+        <td> I can read new stories and learn new words</td>
+    </tr>
+</table>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+    
+
+    
